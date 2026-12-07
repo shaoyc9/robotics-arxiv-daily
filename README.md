@@ -1,4 +1,4 @@
-## Updated on 2026.11.30
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
